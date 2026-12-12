@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Q-Guard features: test cases and Selenium scripts from real usage</title>
+<meta name="google-site-verification" content="v4WpWKIWD9j6FqzTJwfpg99kW1VIHUwOTy4-uyuuVHs" />
+<meta name="description" content="Q-Guard features: identify real user journeys, generate test cases, export test scripts for Selenium, Robot Framework or Playwright, and run them from the platform." />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Features" />
+<meta property="og:url" content="https://q-guard.app/features/" />
+<meta property="og:description" content="Q-Guard features: identify real user journeys, generate test cases, export test scripts for Selenium, Robot Framework or Playwright, and run them from the platform." />
+<meta property="article:published_time" content="2017-10-11T21:12:10+00:00" />
+<meta property="article:modified_time" content="2024-07-29T13:20:23+00:00" />
+<meta property="og:site_name" content="Q-Guard " />
+<meta property="og:image" content="https://q-guard.app/assets/images/imac-mockup-with-a-backdrop-a12634-2.png" />
+<meta property="og:image:width" content="1920" />
+<meta property="og:image:height" content="1440" />
+<meta property="og:image:alt" content="" />
+<meta property="og:locale" content="en_GB" />
+<meta name="twitter:text:title" content="Features" />
+<meta name="twitter:image" content="https://q-guard.app/assets/images/imac-mockup-with-a-backdrop-a12634-2.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="canonical" href="https://q-guard.app/features/" />
+<link rel="icon" href="../assets/images/cropped-Q_01-4-1.png" sizes="32x32" />
+<link rel="icon" href="../assets/images/cropped-Q_01-4-1.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="../assets/images/cropped-Q_01-4-1.png" />
+<link rel="preload" as="image" href="../assets/images/333d1-bg-hero-v4.png" fetchpriority="high" />
+<link rel="stylesheet" href="../assets/css/main.css" />
+<link rel="stylesheet" href="../assets/css/site-refresh.css" />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://q-leap.eu/#organization",
+   "name": "Q-Leap SA",
+   "url": "https://q-leap.eu/",
+   "email": "contact@q-leap.eu",
+   "telephone": "+352 20 21 17",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "10B Rue des Mérovingiens",
+    "postalCode": "8070",
+    "addressLocality": "Bertrange",
+    "addressCountry": "LU"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/company/3037496/",
+    "https://q-bot.eu/"
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://q-guard.app/#software",
+   "name": "Q-Guard",
+   "url": "https://q-guard.app/",
+   "applicationCategory": "DeveloperApplication",
+   "description": "Q-Guard observes how real users move through a web application and turns the journeys they repeat into test cases and test scripts for Selenium (Java, C#, Python, JavaScript), Robot Framework or Playwright (TypeScript). Installed on the customer's own servers.",
+   "featureList": [
+    "Test cases generated from real user journeys",
+    "Test script export: Selenium (Java, C#, Python, JavaScript), Robot Framework, Playwright (TypeScript)",
+    "On-premise installation, data kept on the customer's servers",
+    "Password masking, optional anonymisation of user input"
+   ],
+   "publisher": {
+    "@id": "https://q-leap.eu/#organization"
+   },
+   "sameAs": [
+    "https://chromewebstore.google.com/detail/q-guard-test-runner/aefoifepleogeiicaclpdldfjppdpjbd"
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="wp-singular page-template-default page page-id-19264 wp-custom-logo wp-theme-stratusx wp-child-theme-stratusx-child ehf-template-stratusx ehf-stylesheet-stratusx-child elementor-default elementor-kit-19626 elementor-page elementor-page-19264 th-sticky-header">
+        <!-- Preloader Start -->
+        <div id="loader-wrapper">
+            <div id="loader"></div>
+            <div class="loader-section section-left"></div>
+            <div class="loader-section section-right"></div>
+        </div>
+        <!-- Preloader End -->
+<header class="banner navbar navbar-default navbar-static-top dark-header" role="banner" data-transparent-header="true">
+    	<div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target=".navbar-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <div id="logo">
+                <a href="../">
+                   	                        <img data-rjs="2" class="logo-trans logo-reg" src="../assets/images/QGUARD-logo_white.png"  height='40' width='159'  alt="Q-Guard " />
+                                        <img data-rjs="2" class="logo-main logo-reg" src="../assets/images/QGUARD-logo_white.png"  height='40' width='159'   alt="Q-Guard " />
+				</a>
+            </div>
+        </div>
+        <nav class="collapse navbar-collapse bs-navbar-collapse" role="navigation">
+            <ul id="menu-stratus-one-page" class="nav navbar-nav"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20331"><a href="../about-us/">About</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-19264 current_page_item menu-item-20210"><a href="../features/" aria-current="page">Features</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page"><a href="../how-it-works/">How it works</a></li>
+<li class="menu-item qg-roles-item"><a href="../#for-you" class="qg-roles-toggle" aria-haspopup="true" aria-expanded="false">Who it's for</a><div class="qg-roles-panel"><ul><li><a href="../?role=decision#for-you" data-role="decision"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-6M21 20H3"/></svg></span><span><b>Decision maker</b><small>See what your tests really cover</small></span></a></li><li><a href="../?role=ba#for-you" data-role="ba"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.3-4.3"/></svg></span><span><b>Business analyst</b><small>Rediscover how the application is used</small></span></a></li><li><a href="../?role=po#for-you" data-role="po"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6"/></svg></span><span><b>Product owner</b><small>Know the journeys users rely on</small></span></a></li><li><a href="../?role=consultant#for-you" data-role="consultant"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><span><b>QA consultant</b><small>Start from real usage, not assumptions</small></span></a></li><li><a href="../?role=tester#for-you" data-role="tester"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M4 6l1.2 1.2L7.5 5M4 12l1.2 1.2 2.3-2.2M4 18l1.2 1.2 2.3-2.2"/></svg></span><span><b>Tester</b><small>Turn real journeys into test cases</small></span></a></li><li><a href="../?role=automation#for-you" data-role="automation"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></span><span><b>QA automation engineer</b><small>Export scripts for your framework</small></span></a></li><li><a href="../?role=developer#for-you" data-role="developer"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m4 17 6-5-6-5M12 19h8"/></svg></span><span><b>Developer</b><small>Spot the step that broke</small></span></a></li><li><a href="../?role=ciso#for-you" data-role="ciso"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><span><b>CISO</b><small>Stays on your infrastructure</small></span></a></li></ul></div></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20051"><a href="../support-help-faq/">Support / Help / FAQ</a></li>
+<li class="th-accent menu-item menu-item-type-custom menu-item-object-custom menu-item-19161"><a href="https://outlook.office.com/bookwithme/user/879a650824b34d0185ce7d5c9d61e335%40q-leap.eu/meetingtype/09705449-c7ee-4131-b1b9-3e961b18baf2?anonymous">Book a demo</a></li>
+</ul>        </nav>
+	</div>
+</header>
+  <div class="wrap" role="document">
+    <div class="content">
+<div class="inner-container">
+        <section class="content-editor" role="main">
+    		<div data-elementor-type="wp-post" data-elementor-id="19264" class="elementor elementor-19264" data-elementor-post-type="page">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-40cd0fe elementor-section-height-min-height elementor-section-boxed elementor-section-height-default elementor-section-items-middle" data-id="40cd0fe" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-fcdfb73" data-id="fcdfb73" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-e0a5de9 elementor-view-default elementor-position-top elementor-invisible elementor-widget elementor-widget-themo-header" data-id="e0a5de9" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeIn&quot;}" data-widget_type="themo-header.default">
+				<div class="elementor-widget-container">
+							<div class="th-header-wrap">
+        <div class="elementor-icon-box-wrapper ">
+                            <div class="elementor-icon-box-content">
+                    <h1 class="elementor-icon-box-title">
+                        Q-Guard Features                    </h1>
+                                        <p class="elementor-icon-box-description">Boost your testing with Q-Guard, designed by testers for testers.</p>
+                                    </div>
+            </div>
+        </div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-aislwln elementor-reverse-mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="aislwln" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-yuwsscm" data-id="yuwsscm" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-xifpfhi elementor-widget elementor-widget-image" data-id="xifpfhi" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+															<img loading="lazy" decoding="async" width="1600" height="819" src="../assets/images/product/shot-dashboard.webp" class="qg-shot" alt="Q-Guard dashboard: action types, patterns, test cases, test runs and pattern group coverage" />															</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-qkvyend" data-id="qkvyend" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-vzpnrof elementor-view-default elementor-position-top elementor-invisible elementor-widget elementor-widget-themo-header" data-id="vzpnrof" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInLeft&quot;}" data-widget_type="themo-header.default">
+				<div class="elementor-widget-container">
+							<div class="th-header-wrap">
+        <div class="elementor-icon-box-wrapper ">
+                            <div class="elementor-icon-box-content">
+                    <h3 class="elementor-icon-box-title">
+                        Easy to use. No coding skills required.                     </h3>
+                                        <p class="elementor-icon-box-description">Q-Guard optimizes your testing workflow and quickly generates automated test cases for critical user journeys.</p>
+                                    </div>
+            </div>
+        </div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="qg-features"><article class="qg-feature elementor-invisible" data-settings='{"_animation":"fadeInUp","_animation_delay":0}'><div class="qg-feature-media"><img width="1600" height="740" src="../assets/images/product/shot-sessions.webp" alt="" loading="lazy" decoding="async" /></div><div class="qg-feature-body"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.3-4.3"/></svg></span><h3>Identifies Real User journeys</h3><p>Q-Guard captures user behavior across multiple application environments (production/test) without impacting application performance.</p></div></article><article class="qg-feature elementor-invisible" data-settings='{"_animation":"fadeInUp","_animation_delay":120}'><div class="qg-feature-media"><img width="1600" height="687" src="../assets/images/product/shot-pattern.webp" alt="" loading="lazy" decoding="async" /></div><div class="qg-feature-body"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M4 6l1.2 1.2L7.5 5M4 12l1.2 1.2 2.3-2.2M4 18l1.2 1.2 2.3-2.2"/></svg></span><h3>Assists in creating automated test cases.</h3><p>Q-Guard assists in creating automated test cases, simplifying the process and enhancing efficiency in testing workflows.</p></div></article><article class="qg-feature elementor-invisible" data-settings='{"_animation":"fadeInUp","_animation_delay":240}'><div class="qg-feature-media"><img width="900" height="539" src="../assets/images/product/shot-coverage.webp" alt="" loading="lazy" decoding="async" /></div><div class="qg-feature-body"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-6M21 20H3"/></svg></span><h3>Reports coverage and results.</h3><p>Q-Guard test reports and a dashboard show coverage, results and identified issues.</p></div></article><article class="qg-feature elementor-invisible" data-settings='{"_animation":"fadeInUp","_animation_delay":0}'><div class="qg-feature-media is-stack"><span>Selenium · Java</span><span>C#</span><span>Python</span><span>JavaScript</span><span>Robot Framework</span><span>Playwright · TypeScript</span></div><div class="qg-feature-body"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></span><h3>Export Automated Test Cases</h3><p>Q-Guard exports automated test scripts for Selenium (Java, C#, Python, JavaScript), Robot Framework and Playwright (TypeScript).</p></div></article><article class="qg-feature elementor-invisible" data-settings='{"_animation":"fadeInUp","_animation_delay":120}'><div class="qg-feature-media"><img width="1600" height="335" src="../assets/images/product/shot-main-path.webp" alt="" loading="lazy" decoding="async" /></div><div class="qg-feature-body"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H14a4 4 0 0 1 0 8h-4a4 4 0 0 0 0 8"/></svg></span><h3>Automate Testing</h3><p>Q-Guard automates testing by analyzing visitor interactions, creating test cases, and executing them.</p></div></article><article class="qg-feature elementor-invisible" data-settings='{"_animation":"fadeInUp","_animation_delay":240}'><div class="qg-feature-media"><img width="900" height="427" src="../assets/images/product/shot-run-commands.webp" alt="" loading="lazy" decoding="async" /></div><div class="qg-feature-body"><span class="qg-role-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></svg></span><h3>Execute test cases quickly</h3><p>Q-Guard executes test cases effortlessly, directly from the platform.</p></div></article></section><section class="qg-trust"><div class="qg-trust-inner"><p class="qg-eyebrow">Reuse</p><h2>Each new test builds on the ones before</h2><div class="qg-trust-grid"><div class="qg-trust-card elementor-invisible" data-settings='{"_animation":"fadeInUp","_animation_delay":0}'><h3>Patterns recognised and reused</h3><p>When a session is split into patterns, the ones that already exist, such as Login or Logout, are recognised automatically and reused as they are. Only the new steps need work.</p></div><div class="qg-trust-card elementor-invisible" data-settings='{"_animation":"fadeInUp","_animation_delay":120}'><h3>Whole test cases reused</h3><p>A test case can be reused too: a check written once, for example a maker-checker control, is replayed after every scenario that needs it.</p></div><div class="qg-trust-card elementor-invisible" data-settings='{"_animation":"fadeInUp","_animation_delay":240}'><h3>Nobody has to code</h3><p>The business expert plays the journey in the application as usual. Q-Guard captures each action with a screenshot. The functional tester splits it into patterns, sets the values and runs the test.</p></div></div></div></section>
+<section class="elementor-section elementor-top-section elementor-element elementor-element-ep854fg elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="ep854fg" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-dvjchmk" data-id="dvjchmk" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-9ep469q elementor-widget elementor-widget-spacer" data-id="9ep469q" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-o9cuy6j elementor-widget elementor-widget-themo-call-to-action" data-id="o9cuy6j" data-element_type="widget" data-e-type="widget" data-widget_type="themo-call-to-action.default">
+				<div class="elementor-widget-container">
+							<div class="th-cta">
+					        <div class="th-cta-text">
+		            <span>Is Q-Guard right for your business? </span>
+		        </div>
+                        <div class="th-cta-btn">
+                                    <a class="btn-1 btn th-btn btn-standard-light" href="https://outlook.office.com/bookwithme/user/879a650824b34d0185ce7d5c9d61e335%40q-leap.eu/meetingtype/09705449-c7ee-4131-b1b9-3e961b18baf2?anonymous">
+                                                    Book a demo                                            </a>
+                            </div>
+            		</div>
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-gcu94cv elementor-widget elementor-widget-spacer" data-id="gcu94cv" data-element_type="widget" data-e-type="widget" data-widget_type="spacer.default">
+				<div class="elementor-widget-container">
+							<div class="elementor-spacer">
+			<div class="elementor-spacer-inner"></div>
+		</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+		    </section>    
+	<div class="container">        <div class="row">
+			<div class="col-md-12">
+            </div>
+        </div>
+    </div>    
+    </div>
+    </div>
+  </div>
+<div class="prefooter"></div>
+<footer class="footer" role="contentinfo">
+	<div class="container">
+							<div class="footer-widgets row th-widget-area">
+<div class="footer-area-1 col-md-3 col-sm-6"><section class="widget widget_nav_menu"><div class="widget-inner"><h3 class="widget-title">Product</h3><ul class="menu qg-footer-links"><li><a href="../features/">Features</a></li><li><a href="../how-it-works/">How it works</a></li><li><a href="../licence-and-trial/">Licence &amp; trial</a></li><li><a href="../security-and-data/">Security &amp; data</a></li></ul></div></section></div>
+<div class="footer-area-2 col-md-3 col-sm-6"><section class="widget widget_nav_menu"><div class="widget-inner"><h3 class="widget-title">Who it's for</h3><ul class="menu qg-footer-links"><li><a href="../?role=decision#for-you" data-role="decision">Decision maker</a></li><li><a href="../?role=ba#for-you" data-role="ba">Business analyst</a></li><li><a href="../?role=po#for-you" data-role="po">Product owner</a></li><li><a href="../?role=consultant#for-you" data-role="consultant">QA consultant</a></li><li><a href="../?role=tester#for-you" data-role="tester">Tester</a></li><li><a href="../?role=automation#for-you" data-role="automation">QA automation engineer</a></li><li><a href="../?role=developer#for-you" data-role="developer">Developer</a></li><li><a href="../?role=ciso#for-you" data-role="ciso">CISO</a></li></ul></div></section></div>
+<div class="footer-area-3 col-md-3 col-sm-6"><section class="widget widget_nav_menu"><div class="widget-inner"><h3 class="widget-title">Resources</h3><ul class="menu qg-footer-links"><li><a href="../support-help-faq/">Support / Help / FAQ</a></li><li><a href="../contact/">Contact us</a></li><li><a rel="privacy-policy" href="../privacy-policy/">Privacy Policy</a></li><li><a href="../fr/" hreflang="fr" lang="fr">Version française</a></li></ul></div></section></div>
+<div class="footer-area-4 col-md-3 col-sm-6"><section class="widget widget_nav_menu"><div class="widget-inner"><h3 class="widget-title">Company</h3><p>Q-Guard is developed in Luxembourg by <a href="https://q-leap.eu">Q-Leap</a>, a software testing company.</p><ul class="menu qg-footer-links"><li><a href="../about-us/">About us</a></li><li><a target='_blank' href='mailto:contact@q-leap.eu'>contact@q-leap.eu</a></li><li><a href='tel:00352%20202117'>+352 20 21 17</a></li><li><a target=_blank rel=noopener href='https://www.linkedin.com/company/3037496/'>LinkedIn</a></li></ul></div></section></div>
+</div>
+	</div>
+    <div class="footer-btm-bar">        
+        <div class="container">    
+            <div class="footer-copyright row">
+                <div class="col-xs-12">
+                    <p>  <span class="footer_credit">Q-LEAP SA © 2026. All Rights Reserved. Made with <i class="fa fa-heart-o"></i> by <a href="https://digital.q-leap.eu/">Q-DIGITAL</a></span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@8.4.5/swiper-bundle.min.js" defer></script>
+<script src="../assets/js/main.js" defer></script>
+<script src="../assets/js/site-refresh.js" defer></script>
+</body>
+</html>
